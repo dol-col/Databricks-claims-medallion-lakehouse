@@ -1,0 +1,12 @@
+version: 2
+sources:
+  - name: silver
+    database: claims_lakehouse
+    schema: silver
+    tables:
+      - name: claims
+        loaded_at_field: _ingest_ts
+        freshness: {warn_after: {count: 1, period: day}, error_after: {count: 3, period: day}}
+        columns:
+          - {name: claim_id, tests: [not_null]}
+          - {name: tenant_id, tests: [not_null]}

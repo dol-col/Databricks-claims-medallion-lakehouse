@@ -1,0 +1,27 @@
+.local_lakehouse/
+__pycache__/
+.pytest_cache/
+spark-warehouse/
+metastore_db/
+derby.log
+dbt/target/
+dbt/logs/
+.env
+.history
+
+
+# Virtual environments
+.venv/
+venv/
+
+# Databricks local configuration and deployment state
+.databricks/
+.bundle/
+
+# Generated Python distributions
+build/
+dist/
+*.egg-info/
+
+# Generated datasets
+data/

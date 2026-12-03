@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: claims_monthly
+    description: Monthly claim volume, dollars and denial rate by tenant and program.
+    columns:
+      - {name: tenant_id, tests: [not_null]}
+      - {name: claim_month, tests: [not_null]}
+      - {name: claim_count, tests: [not_null]}
